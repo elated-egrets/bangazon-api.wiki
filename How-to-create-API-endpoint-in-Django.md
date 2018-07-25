@@ -6,6 +6,8 @@ What Riley told Johnny that one time during school
    - Ex. Api/models/user_model.py
 1. Create model
    - Ex.[Category Model](https://github.com/elated-egrets/bangazon-api/blob/master/Api/models/category_model.py)
+1. In Api/models/__init__.py, import the module:
+   - from .
 1. Head to app/serializer
 1. Create a new file for endpoint serializer
    - Ex. Api/serializers/user_serializer/py
