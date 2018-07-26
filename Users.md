@@ -13,7 +13,7 @@ Behavior of Users
    - /users/
    - creates a new user
 1. PUT
-   - /users/
-   - 
+   - /users/<user_id>
+   - all fields are required: first_name, last_name, password, email
 
 
