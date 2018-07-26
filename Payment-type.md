@@ -14,5 +14,7 @@
 - updates information about a payment type
 1. DELETE
 - Safe Delete, payment should be masked from general queries, but still be accessible by primary key lookup
+- Deleting a payment type will make it no longer be listed in a general query for payment types on /api/payment
+- Individual deleted payment types are still accessible by primary key lookup on path /api/payment/(payment_id)
 
 
