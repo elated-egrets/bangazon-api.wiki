@@ -1,5 +1,5 @@
 1. GET (Single Item)
-   - /category/<id>
+   - /category/<category_id>
    - returns a JSON object with a single category
 1. GET (List)
    - /category/
