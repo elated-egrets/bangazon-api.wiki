@@ -1,9 +1,9 @@
 1. GET (Single Item)
    - /category/<id>
-   - returns a JSON object with a single product
+   - returns a JSON object with a single category
 1. GET (List)
-   - User should be able to GET a list, and GET a single item.
-   - returns an array of objects
+   - /category/
+   - returns a list of categories as an array of objects
 1. POST
    - Create a new product
    - /category/
@@ -12,5 +12,6 @@
    - /category/<id>
    - All keys are required when editing
 1. DELETE
-   - Safe cascade delete from intersection table
    - /category/<id>
+   - Deletes from Category table
+   - Sets Foreign Key of deleted category on products to NULL
