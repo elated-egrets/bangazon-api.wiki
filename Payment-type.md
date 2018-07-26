@@ -15,6 +15,10 @@
 1. DELETE
 - Safe Delete, payment should be masked from general queries, but still be accessible by primary key lookup
 - Deleting a payment type will make it no longer be listed in a general query for payment types on /api/payment
-- Individual deleted payment types are still accessible by primary key lookup on path /api/payment/(payment_id)
+- Individual deleted payment types are still accessible by primary key lookup on path /api/payment/[id] where id is the integer id for the payment type object
+
+1. Routes
+- Payment type lives on the route /api/payment from the root directory of the project. 
+- Detailed view (as well as PUT, DELETE methods) can be requested from route /api/payment/[id] where id is the integer id for the payment type object
 
 
